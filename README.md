@@ -64,7 +64,7 @@ Tableau
 
 ### Security & Digital Forensics
 * **DFIR – IIS Web Shell & AgentTesla Investigation:** Forensic reconstruction of web shells, reverse shells, and malware persistence using **Wireshark** and **Volatility 3**.
-* **SOC Lateral Movement Investigation:** Tier 1/2 tracking of internal traversal via Windows Event Logs (`4624`, `5001`) and **VirtualSOC SIEM**.
+* **[SOC Lateral Movement Investigation](https//github.com/PatriciaStephanie5/soc-lateral-movement-investigation)** Tier 1/2 tracking of internal traversal via Windows Event Logs (`4624`, `5001`) and **VirtualSOC SIEM**.
 * **SOC Incident Investigation & Response:** Full-lifecycle incident mapping (phishing, credential theft, ransomware) to **MITRE ATT&CK** and GDPR Article 33.
 * **Phishing Awareness Simulation:** Converted simulated attack telemetry into actionable user training and technical guardrails.
 

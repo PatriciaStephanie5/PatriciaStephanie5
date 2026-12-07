@@ -1,7 +1,7 @@
 # Patricia Stephanie | Cybersecurity, Threat Intelligence & Data-Driven Automation
 
 ![CompTIA Security+](https://shields.io)(https://www.credly.com/earner/earned/badge/b3940bc2-8629-46e6-b56a-8107308345bc)
-![Cisco Cybersecurity Defense Analyst](https://shields.io)(https://www.credly.com/earner/earned/badge/a050943d-4b0f-4255-bd71-98bb6747ce9)
+![Cisco Cybersecurity Defense Analyst](https://shields.io)(https://www.credly.com/earner/earned/badge/a050943d-4b0f-4255-bd71-98bb6747ce94)
 ![Cisco Junior Cybersecurity Analyst](https://shields.io)()
 ![Cisco Data Analytics Essentials](https://shields.io)()
 ![IBM AI Fundamentals](https://shields.io)()

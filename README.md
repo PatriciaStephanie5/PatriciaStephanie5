@@ -2,9 +2,9 @@
 
 ![CompTIA Security+](https://shields.io)(https://www.credly.com/earner/earned/badge/b3940bc2-8629-46e6-b56a-8107308345bc)
 ![Cisco Cybersecurity Defense Analyst](https://shields.io)(https://www.credly.com/earner/earned/badge/a050943d-4b0f-4255-bd71-98bb6747ce94)
-![Cisco Junior Cybersecurity Analyst](https://shields.io)()
-![Cisco Data Analytics Essentials](https://shields.io)()
-![IBM AI Fundamentals](https://shields.io)()
+![Cisco Junior Cybersecurity Analyst](https://shields.io)(https://www.credly.com/earner/earned/badge/b2a3c705-4c14-435c-84a3-14db8440580e)
+![Cisco Data Analytics Essentials](https://shields.io)(https://www.credly.com/earner/earned/badge/db153d7d-840d-445b-9865-c8795bf2589c)
+![IBM AI Fundamentals](https://shields.io)(https://www.credly.com/earner/earned/badge/6348db55-8eeb-4e10-b983-91c5ebe404f0)
 
 I am a **CompTIA Security+ certified** cybersecurity professional specializing in **SOC Operations**, **DFIR**, and **Penetration Testing**, backed by experience in **Data Analytics, AI, and GTM Automation**. I bridge security and data by applying the same analytical logic—hunting anomalies, examining telemetry, and automating pipelines—to turn raw signals into actionable intelligence.
 

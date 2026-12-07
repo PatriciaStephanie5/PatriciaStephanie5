@@ -1,6 +1,6 @@
 # Patricia Stephanie | Cybersecurity, Threat Intelligence & Data-Driven Automation
 
-![CompTIA Security+](badges/comptia-security-plus.jpg)
+![CompTIA Security+](badges/comptia-security-plus.png)
 ![Cisco Cybersecurity Defense Analyst](badges/cybersecurity-defense.jpg)
 ![Cisco Junior Cybersecurity Analyst](badges/junior-cybersecurity-Analyst.jpg)
 ![Cisco Data Analytics Essentials](badges/data-analytics.jpg)
@@ -9,9 +9,9 @@
 I am a **CompTIA Security+ certified** cybersecurity professional specializing in **SOC Operations**, **DFIR**, and **Penetration Testing**, backed by experience in **Data Analytics, AI, and GTM Automation**. I bridge security and data by applying the same analytical logic—hunting anomalies, examining telemetry, and automating pipelines—to turn raw signals into actionable intelligence.
 
 **Kampala, Uganda** · Open to remote opportunities  
-![LinkedIn](https://www.linkedin.com/in/timbapatstephanie1998)
-![GitHub](https://github.com/PatStephanie5)
-![Tableau Public](https://tableau.com)
+**[LinkedIn](https://www.linkedin.com/in/timbapatstephanie1998)**
+**[GitHub](https://github.com/PatStephanie5)**
+**[Tableau Public](https://tableau.com)**
 
 ---
 

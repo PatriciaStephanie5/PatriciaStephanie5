@@ -30,7 +30,7 @@ I am a **CompTIA Security+ certified** cybersecurity professional specializing i
 | **CompTIA Security+** | CompTIA | Threat Management, Cryptography, IAM, Network Architecture, Risk Mitigation |
 | **[Cybersecurity Defense Analyst](certifications/Cyberdefense-Analyst.pdf)** | Cisco Networking Academy | SOC Operations, Splunk, Threat Hunting, Kill Chain, Big Data Analysis, Threat Detection |
 | **[Junior Cybersecurity Analyst](certifications/Junior-Cybersecurity-Analyst.pdf)** | Cisco Networking Academy | Network Hardening, Endpoint Security, Firewalls, HIPS, Linux/Windows Security |
-| **[Data Analytics Essentials](Data-Analytics.pdf)** | Cisco Networking Academy | SQL, Excel, Tableau, Data Visualization, Dashboarding, Data Storytelling |
+| **[Data Analytics Essentials](certifications/Data-Analytics.pdf)** | Cisco Networking Academy | SQL, Excel, Tableau, Data Visualization, Dashboarding, Data Storytelling |
 | **[AI Fundamentals with IBM SkillsBuild](certifications/AI-Fundamentals.pdf)** | Cisco & IBM | ML, Deep Learning, NLP, Computer Vision, Neural Networks, Watson Studio, AI Ethics |
 
 ---

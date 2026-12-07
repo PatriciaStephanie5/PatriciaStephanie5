@@ -1,10 +1,10 @@
 # Patricia Stephanie | Cybersecurity, Threat Intelligence & Data-Driven Automation
 
-![CompTIA Security+](badges/comptia-security-plus.png)
-![Cisco Cybersecurity Defense Analyst](badges/cybersecurity-defense.png)
-![Cisco Junior Cybersecurity Analyst](badges/junior-cybersecurity-Analyst.png)
-![Cisco Data Analytics Essentials](badges/data-analytics.png)
-![IBM AI Fundamentals](badges/AI-fundamentals.png)
+![CompTIA Security+](badges/comptia-security-plus.jpg)
+![Cisco Cybersecurity Defense Analyst](badges/cybersecurity-defense.jpg)
+![Cisco Junior Cybersecurity Analyst](badges/junior-cybersecurity-Analyst.jpg)
+![Cisco Data Analytics Essentials](badges/data-analytics.jpg)
+![IBM AI Fundamentals](badges/AI-fundamentals.jpg)
 
 I am a **CompTIA Security+ certified** cybersecurity professional specializing in **SOC Operations**, **DFIR**, and **Penetration Testing**, backed by experience in **Data Analytics, AI, and GTM Automation**. I bridge security and data by applying the same analytical logic—hunting anomalies, examining telemetry, and automating pipelines—to turn raw signals into actionable intelligence.
 
@@ -28,10 +28,10 @@ I am a **CompTIA Security+ certified** cybersecurity professional specializing i
 | Credential | Issuing Organization | Key Competencies Covered |
 | :--- | :--- | :--- |
 | **CompTIA Security+** | CompTIA | Threat Management, Cryptography, IAM, Network Architecture, Risk Mitigation |
-| **Cybersecurity Defense Analyst** | Cisco Networking Academy | SOC Operations, Splunk, Threat Hunting, Kill Chain, Big Data Analysis, Threat Detection |
-| **Junior Cybersecurity Analyst** | Cisco Networking Academy | Network Hardening, Endpoint Security, Firewalls, HIPS, Linux/Windows Security |
-| **Data Analytics Essentials** | Cisco Networking Academy | SQL, Excel, Tableau, Data Visualization, Dashboarding, Data Storytelling |
-| **AI Fundamentals with IBM SkillsBuild** | Cisco & IBM | ML, Deep Learning, NLP, Computer Vision, Neural Networks, Watson Studio, AI Ethics |
+| **[Cybersecurity Defense Analyst](certifications/Cyberdefense-Analyst.pdf)** | Cisco Networking Academy | SOC Operations, Splunk, Threat Hunting, Kill Chain, Big Data Analysis, Threat Detection |
+| **[Junior Cybersecurity Analyst](certifications/Junior-Cybersecurity-Analyst.pdf)** | Cisco Networking Academy | Network Hardening, Endpoint Security, Firewalls, HIPS, Linux/Windows Security |
+| **[Data Analytics Essentials](Data-Analytics)** | Cisco Networking Academy | SQL, Excel, Tableau, Data Visualization, Dashboarding, Data Storytelling |
+| **[AI Fundamentals with IBM SkillsBuild](certifications/AI-Fundamentals.pdf)** | Cisco & IBM | ML, Deep Learning, NLP, Computer Vision, Neural Networks, Watson Studio, AI Ethics |
 
 ---
 

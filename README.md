@@ -1,17 +1,17 @@
 # Patricia Stephanie | Cybersecurity, Threat Intelligence & Data-Driven Automation
 
-![CompTIA Security+](https://shields.io)(https://www.credly.com/earner/earned/badge/b3940bc2-8629-46e6-b56a-8107308345bc)
-![Cisco Cybersecurity Defense Analyst](https://shields.io)(https://www.credly.com/earner/earned/badge/a050943d-4b0f-4255-bd71-98bb6747ce94)
-![Cisco Junior Cybersecurity Analyst](https://shields.io)(https://www.credly.com/earner/earned/badge/b2a3c705-4c14-435c-84a3-14db8440580e)
-![Cisco Data Analytics Essentials](https://shields.io)(https://www.credly.com/earner/earned/badge/db153d7d-840d-445b-9865-c8795bf2589c)
-![IBM AI Fundamentals](https://shields.io)(https://www.credly.com/earner/earned/badge/6348db55-8eeb-4e10-b983-91c5ebe404f0)
+![CompTIA Security+](badges/comptia-security-plus.png)
+![Cisco Cybersecurity Defense Analyst](badges/cybersecurity-defense.png)
+![Cisco Junior Cybersecurity Analyst](badges/junior-cybersecurity-Analyst.png)
+![Cisco Data Analytics Essentials](badges/data-analytics.png)
+![IBM AI Fundamentals](badges/AI-fundamentals.png)
 
 I am a **CompTIA Security+ certified** cybersecurity professional specializing in **SOC Operations**, **DFIR**, and **Penetration Testing**, backed by experience in **Data Analytics, AI, and GTM Automation**. I bridge security and data by applying the same analytical logic—hunting anomalies, examining telemetry, and automating pipelines—to turn raw signals into actionable intelligence.
 
 **Kampala, Uganda** · Open to remote opportunities  
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![GitHub](https://shields.io)](https://github.com)
-[![Tableau Public](https://shields.io)](https://tableau.com)
+![LinkedIn](https://www.linkedin.com/in/timbapatstephanie1998)
+![GitHub](https://github.com/PatStephanie5)
+![Tableau Public](https://tableau.com)
 
 ---
 
@@ -38,20 +38,25 @@ I am a **CompTIA Security+ certified** cybersecurity professional specializing i
 ## Technical Stack & Tools
 
 **Cybersecurity, DFIR & Pentesting**  
-![Splunk](https://shields.io)
-![Wireshark](https://shields.io)
-![Linux](https://shields.io)
-![Kali Linux](https://shields.io)
-![Volatility 3](https://shields.io)
-![MITRE ATT&CK](https://shields.io)
+Splunk
+Wireshark
+Linux
+Kali Linux
+Volatility3
+Cyberchef
+VirusTotal
+MITRE ATT&CK
+Memdump
+PowerShell
 
 **Data Analytics, AI & GTM Automation**  
-![Python](https://shields.io)
-![SQL](https://shields.io)
-![Tableau](https://shields.io)
-![IBM Watson](https://shields.io)
-![n8n](https://shields.io)
-![Clay](https://shields.io)
+Python
+SQL
+Tableau
+IBM Watson
+n8n
+Clay
+Tableau
 
 ---
 
@@ -64,9 +69,9 @@ I am a **CompTIA Security+ certified** cybersecurity professional specializing i
 * **Phishing Awareness Simulation:** Converted simulated attack telemetry into actionable user training and technical guardrails.
 
 ### Data, Intelligence & Automation Pipelines
-* **[GTM Lead Scoring & Clay Export Pipeline](https://github.com):** Automated enrichment and lead-scoring pipeline turning prospect signals into revenue workflows.
-* **[Market Expansion Intelligence Pipeline](https://github.com):** Data-driven market research and intelligence aggregation workflow.
-* **[Business Intelligence Project](https://github.com) & [Social Media Analytics Pipeline](https://github.com):** End-to-end ETL, statistical analysis, and visual reporting.
+* **[GTM Lead Scoring & Clay Export Pipeline](https://github.com/PatriciaStephanie5/GTM-lead-scoring-pipeline-growthForge):** Automated enrichment and lead-scoring pipeline turning prospect signals into revenue workflows.
+* **[Market Expansion Intelligence Pipeline](https://github.com/PatriciaStephanie5/Market-Expansion-Intelligence-Pipeline):** Data-driven market research and intelligence aggregation workflow.
+* **[Business Intelligence Project](https://github.com/PatriciaStephanie5/Business-Intelligence-Project) & [Social Media Analytics Pipeline](https://github.com/PatriciaStephanie5/Social-Media-Analytics-Pipeline):** End-to-end ETL, statistical analysis, and visual reporting.
 
 ---
 

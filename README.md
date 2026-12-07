@@ -10,8 +10,8 @@ I am a **CompTIA Security+ certified** cybersecurity professional specializing i
 
 **Kampala, Uganda** · Open to remote opportunities  
 **[LinkedIn](https://www.linkedin.com/in/timbapatstephanie1998)**
-**[GitHub](https://github.com/PatStephanie5)**
-**[Tableau Public](https://tableau.com)**
+**[GitHub](https://github.com/PatriciaStephanie5)**
+**[Tableau Public](https://public.tableau.com/app/profile/timba.patricia.stephanie/vizzes)**
 
 ---
 

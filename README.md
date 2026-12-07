@@ -1,61 +1,77 @@
-# Patricia Stephanie | Cybersecurity | SOC & DFIR | Data Analytics
+# Patricia Stephanie | Cybersecurity, Threat Intelligence & Data-Driven Automation
 
-I build practical defensive security skills through hands-on labs, SOC investigations, and DFIR case studies while preparing for CompTIA Security+ (SY0-701). I also bring experience in data analytics and GTM automation.
+![CompTIA Security+](https://shields.io)
+![Cisco Cybersecurity Defense Analyst](https://shields.io)
+![Cisco Junior Cybersecurity Analyst](https://shields.io)
+![Cisco Data Analytics Essentials](https://shields.io)
+![IBM AI Fundamentals](https://shields.io)
+
+I am a **CompTIA Security+ certified** cybersecurity professional specializing in **SOC Operations**, **DFIR**, and **Penetration Testing**, backed by experience in **Data Analytics, AI, and GTM Automation**. I bridge security and data by applying the same analytical logic—hunting anomalies, examining telemetry, and automating pipelines—to turn raw signals into actionable intelligence.
 
 **Kampala, Uganda** · Open to remote opportunities  
-[LinkedIn](https://www.linkedin.com/in/timbapatstephanie1998) · [Tableau Public](https://public.tableau.com/app/profile/timba.patricia.stephanie)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![GitHub](https://shields.io)](https://github.com)
+[![Tableau Public](https://shields.io)](https://tableau.com)
 
 ---
 
-## Security Focus
-I document real investigation workflows rather than just completing course modules. Current work centres on:
+## How My Core & Secondary Disciplines Connect
 
-- SOC Tier 1 / Tier 2 investigation and response
-- Digital Forensics & Incident Response (DFIR)
-- Network and endpoint hardening
-- Phishing and social-engineering analysis
-- MITRE ATT&CK mapping and evidence-based reporting
-
-**Workflow I follow:**  
-Problem → Environment → Method → Evidence → Findings → Containment → Lessons
+* **Security Telemetry & Big Data:** Analyzing SIEM logs and network captures relies on the exact querying and filtering skills used in SQL and Python pipelines.
+* **Offensive & Defensive Security:** Pairing **SOC/DFIR** investigations with **Penetration Testing** to understand how threats evade defenses and how to catch them early.
+* **AI & Workflow Automation:** Using **IBM Watson Studio**, **n8n**, **Clay**, and **Python** to streamline threat triage and GTM lead-scoring workflows.
 
 ---
 
-## Featured Cybersecurity Projects
+## Verified Certifications & Career Paths
 
-### [DFIR – IIS Web Shell & AgentTesla Investigation](https://github.com/PatriciaStephanie5/DFIR-IIS-WebShell-AgentTesla-Investigation)
-End-to-end DFIR case: web shell deployment, reverse shell, and AgentTesla persistence. Analysed with Wireshark and Volatility 3.
-
-### [SOC Lateral Movement Investigation](https://github.com/PatriciaStephanie5/SOC-lateral-movement-investigation)
-Tier 1/Tier 2 SOC investigation of lateral movement and defense evasion using Windows Event logs (5001 / 4624) and VirtualSOC SIEM.
-
-### [SOC Incident Investigation & Response](https://github.com/PatriciaStephanie5/SOC-incident-investigation-response)
-Full-lifecycle case study: phishing → credential theft → impossible travel → ransomware. Includes MITRE ATT&CK mapping and GDPR Article 33 exercise.
-
-### [Phishing Awareness Simulation](https://github.com/PatriciaStephanie5/phishing-awareness-simulation)
-Mastercard Forage simulation. Translated campaign metrics into employee awareness recommendations and technical controls.
-
-### Earlier Hardening & Lab Work
-- [Network Segmentation & Hardening](https://github.com/PatriciaStephanie5/cybersec-network-segmentation-and-hardening)
-- [Endpoint Hardening](https://github.com/PatriciaStephanie5/cybersec-endpoint-hardening)
-- [Credential Security Analysis](https://github.com/PatriciaStephanie5/cybersec-credential-security-analysis)
-- [Web & Network Traffic Analysis](https://github.com/PatriciaStephanie5/Cybersec-Web-and-Network-Analysis)
-- [Virtual Lab Environment](https://github.com/PatriciaStephanie5/Cybersec-virtual-lab-environment)
+| Credential | Issuing Organization | Key Competencies Covered |
+| :--- | :--- | :--- |
+| **CompTIA Security+** | CompTIA | Threat Management, Cryptography, IAM, Network Architecture, Risk Mitigation |
+| **Cybersecurity Defense Analyst** | Cisco Networking Academy | SOC Operations, Splunk, Threat Hunting, Kill Chain, Big Data Analysis, Threat Detection |
+| **Junior Cybersecurity Analyst** | Cisco Networking Academy | Network Hardening, Endpoint Security, Firewalls, HIPS, Linux/Windows Security |
+| **Data Analytics Essentials** | Cisco Networking Academy | SQL, Excel, Tableau, Data Visualization, Dashboarding, Data Storytelling |
+| **AI Fundamentals with IBM SkillsBuild** | Cisco & IBM | ML, Deep Learning, NLP, Computer Vision, Neural Networks, Watson Studio, AI Ethics |
 
 ---
 
-## Additional Strengths
-Data analytics, lead scoring, and workflow automation (Python, SQL, Tableau, n8n, Clay). These skills support threat hunting, reporting, and process improvement in security teams.
+## Technical Stack & Tools
+
+**Cybersecurity, DFIR & Pentesting**  
+![Splunk](https://shields.io)
+![Wireshark](https://shields.io)
+![Linux](https://shields.io)
+![Kali Linux](https://shields.io)
+![Volatility 3](https://shields.io)
+![MITRE ATT&CK](https://shields.io)
+
+**Data Analytics, AI & GTM Automation**  
+![Python](https://shields.io)
+![SQL](https://shields.io)
+![Tableau](https://shields.io)
+![IBM Watson](https://shields.io)
+![n8n](https://shields.io)
+![Clay](https://shields.io)
+
+---
+
+## Featured Investigations & Data Pipelines
+
+### Security & Digital Forensics
+* **DFIR – IIS Web Shell & AgentTesla Investigation:** Forensic reconstruction of web shells, reverse shells, and malware persistence using **Wireshark** and **Volatility 3**.
+* **SOC Lateral Movement Investigation:** Tier 1/2 tracking of internal traversal via Windows Event Logs (`4624`, `5001`) and **VirtualSOC SIEM**.
+* **SOC Incident Investigation & Response:** Full-lifecycle incident mapping (phishing, credential theft, ransomware) to **MITRE ATT&CK** and GDPR Article 33.
+* **Phishing Awareness Simulation:** Converted simulated attack telemetry into actionable user training and technical guardrails.
+
+### Data, Intelligence & Automation Pipelines
+* **[GTM Lead Scoring & Clay Export Pipeline](https://github.com):** Automated enrichment and lead-scoring pipeline turning prospect signals into revenue workflows.
+* **[Market Expansion Intelligence Pipeline](https://github.com):** Data-driven market research and intelligence aggregation workflow.
+* **[Business Intelligence Project](https://github.com) & [Social Media Analytics Pipeline](https://github.com):** End-to-end ETL, statistical analysis, and visual reporting.
 
 ---
 
 ## Current Focus
-- CompTIA Security+ SY0-701 preparation
-- Expanding SOC and DFIR case studies
-- Building clean, evidence-based documentation
+* Expanding hands-on **Penetration Testing** and offensive labs to complement blue-team operations.
+* Building custom **Splunk** detection rules and **Python** log-parsing scripts for **DFIR & SOC** use cases.
+* Applying **AI & automated workflows** to accelerate threat intelligence and GTM operations.
 
----
-
-## Connect
-[LinkedIn](https://www.linkedin.com/in/timbapatstephanie1998)  
-[Email](mailto:patriciatstephanie@gmail.com)

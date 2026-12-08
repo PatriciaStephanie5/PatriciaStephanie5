@@ -63,10 +63,11 @@ Tableau
 ## Featured Investigations & Data Pipelines
 
 ### Security & Digital Forensics
-* **DFIR – IIS Web Shell & AgentTesla Investigation:** Forensic reconstruction of web shells, reverse shells, and malware persistence using **Wireshark** and **Volatility 3**.
-* **[SOC Lateral Movement Investigation](https//github.com/PatriciaStephanie5/SOC-Lateral-Movement-Investigation)** Tier 1/2 tracking of internal traversal via Windows Event Logs (`4624`, `5001`) and **VirtualSOC SIEM**.
-* **SOC Incident Investigation & Response:** Full-lifecycle incident mapping (phishing, credential theft, ransomware) to **MITRE ATT&CK** and GDPR Article 33.
-* **Phishing Awareness Simulation:** Converted simulated attack telemetry into actionable user training and technical guardrails.
+* **[DFIR IIS Web Shell & AgentTesla Investigation](https://github.com/PatriciaStephanie5/DFIR-IIS-WebShell-AgentTesla-Investigation)** Forensic reconstruction of web shells, reverse shells, and malware persistence using **Wireshark** and **Volatility 3**.
+* **[SOC Lateral Movement Investigation](https://github.com/PatriciaStephanie5/SOC-lateral-movement-investigation)** Tier 1/2 tracking of internal traversal via Windows Event Logs (`4624`, `5001`) and **VirtualSOC SIEM**.
+* **[SOC Incident Investigation & Response](https://github.com/PatriciaStephanie5/SOC-incident-investigation-response)** Full-lifecycle incident mapping (phishing, credential theft, ransomware) to **MITRE ATT&CK** and GDPR Article 33.
+* **[Phishing Awareness Simulation](https://github.com/PatriciaStephanie5/phishing-awareness-simulation)** Converted simulated attack telemetry into actionable user training and technical guardrails.
+* **[Malware Network Forensics XLMRAT AsyncRAT](https://github.com/PatriciaStephanie5/Malware-Network-Forensics-XLMRat-AsyncRAT)** Analyzed different stages of the XLMRat-AsyncRAT malware intrusion using network forensics and malware analysis
 
 ### Data, Intelligence & Automation Pipelines
 * **[GTM Lead Scoring & Clay Export Pipeline](https://github.com/PatriciaStephanie5/GTM-lead-scoring-pipeline-growthForge):** Automated enrichment and lead-scoring pipeline turning prospect signals into revenue workflows.
